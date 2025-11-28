@@ -66,9 +66,9 @@ MIGRATIONS_DIR=./migrations
 (.venv) ➜  pydantic_noorm git:(main) ✗ noorm         
 
 Usage:
-    norm create <migration_name>  # create new migration
-    norm up                        # apply all pending migrations
-    norm down                      # rollback all applied migrations
+    noorm create <migration_name>  # create new migration
+    noorm up                        # apply all pending migrations
+    noorm down                      # rollback all applied migrations
 ```
 
 
